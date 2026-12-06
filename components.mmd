@@ -1,0 +1,14 @@
+flowchart LR
+  subgraph Browser
+    HTML[7 page shells + 404.html]
+    CSS[styles.css]
+    JS[script.js: header, footer, language switch, form validation]
+    TR[translations.js: kk, ru, en]
+    LS[(localStorage: lang)]
+  end
+  HTML --> CSS
+  HTML --> JS
+  JS --> TR
+  JS <--> LS
+  JS -->|mailto:| MAIL[Visitor email app]
+  HOST[InfinityFree htdocs, HTTPS] --> Browser
