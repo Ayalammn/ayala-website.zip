@@ -1,0 +1,15 @@
+sequenceDiagram
+  actor V as Visitor
+  participant P as HTML page
+  participant S as script.js
+  participant T as translations.js
+  participant L as localStorage
+  V->>P: Open any page
+  P->>S: Load script
+  S->>L: Read saved language
+  S->>T: Get texts for language
+  S->>P: Fill data-i18n, set html lang, title, meta
+  V->>S: Click KK / RU / EN
+  S->>L: Save language
+  S->>T: Get texts for new language
+  S->>P: Update text, html lang, title, meta
