@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<!-- contact.html: page shell. Text comes from translations.js via data-i18n keys. -->
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ayala Tileuzhan</title><meta name="description" content=""><link rel="stylesheet" href="styles.css"></head>
+<body data-page="contact"><div id="hdr"></div>
+<main id="main">
+<h2 data-i18n="h_contact"></h2><p><span data-i18n="contact_p"></span> <a href="mailto:ayala.tileuzhan@icloud.com">ayala.tileuzhan@icloud.com</a></p>
+<form id="form" novalidate>
+<label for="name" data-i18n="f_name"></label><input id="name" name="name" autocomplete="name" aria-describedby="err-name"><p class="err" id="err-name" aria-live="polite"></p>
+<label for="email" data-i18n="f_email"></label><input id="email" name="email" type="email" autocomplete="email" aria-describedby="err-email"><p class="err" id="err-email" aria-live="polite"></p>
+<label for="msg" data-i18n="f_msg"></label><textarea id="msg" name="msg" rows="5" aria-describedby="err-msg"></textarea><p class="err" id="err-msg" aria-live="polite"></p>
+<button class="btn" type="submit" data-i18n="f_send"></button><p id="status" aria-live="polite"></p></form>
+<h2 data-i18n="h_priv" style="margin-top:2.5rem;font-size:1.5rem"></h2><p data-i18n="priv"></p>
+</main><div id="ftr"></div>
+<script src="translations.js"></script><script src="script.js"></script></body></html>
